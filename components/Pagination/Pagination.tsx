@@ -12,7 +12,7 @@ export default function Pagination( { totalPages, setPage, page}: PaginationProp
     return (
 
         <ReactPaginate
-	      pageCount={totalPages}
+	    pageCount={totalPages}
         pageRangeDisplayed={4}
         marginPagesDisplayed={1}
         onPageChange={({selected}) => setPage(selected + 1)}

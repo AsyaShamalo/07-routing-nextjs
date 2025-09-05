@@ -11,7 +11,8 @@ export default function TagsMenu() {
   const [isOpen, setIsOpen] = useState(false);
 
 
-  return (<div className={css.menuContainer}>
+  return (
+  <div className={css.menuContainer}>
   <button className={css.menuButton} onClick={() => setIsOpen(!isOpen)}>
     Notes ▾
   </button>
