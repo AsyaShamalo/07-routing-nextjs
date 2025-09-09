@@ -15,5 +15,6 @@ export default function SideBarNotes() {
           {typeof tag === 'string' ? tag : tag}
         </Link>
       </li>))}
-    </ul>)
+    </ul>
+    )
 }

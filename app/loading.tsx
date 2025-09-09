@@ -1,5 +1,7 @@
 const loading = () =>{
-    return (<p>Loading, please wait...</p>)
+    return (
+    <p>Loading, please wait...</p>
+    )
 }
 
 export default loading;
