@@ -36,6 +36,7 @@ const NoteListClient = ({ tag }: NoteListClientProps) => {
     refetchOnMount: false,
   });
 
+
   const totalPages = data?.totalPages || 0;
   return (
     <div className={css.app}>
@@ -51,5 +52,5 @@ const NoteListClient = ({ tag }: NoteListClientProps) => {
     </div>
   );
 }
-  
+
 export default NoteListClient;

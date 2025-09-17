@@ -12,12 +12,13 @@ export interface CreateNoteParams {
     tag: 'Todo' | 'Work' | 'Personal' | 'Meeting' | 'Shopping';
 }
 
-export const fetchNotes = async (page: number, query: string): Promise<NoteResponse> => {
+export const fetchNotes = async (page: number, query: string, tag?: string): Promise<NoteResponse> => {
     const params = {
         params:{
         search: query,
         page: page,
         perPage: 12,
+        tag: tag,
     },
     headers: {
         'Content-Type': 'application/json',
